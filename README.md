@@ -1,0 +1,2 @@
+# SensorMCPServer
+Exploring MCP Servers
